@@ -3,7 +3,7 @@ import { useAuth0 } from "@auth0/auth0-react";
 
 
 const Contact = () => {
-  const {isAuthenticated, user} = useAuth0(); 
+  const {isAuthenticated, user} = useAuth0();  
 
   const Wrapper = styled.section`
     padding: 9rem 0 5rem 0;
