@@ -62,7 +62,7 @@ const Contact = () => {
               type="text"
               placeholder="username"
               name="username"
-              value={isAuthenticated ? user.name : ""}
+              defaultValue={isAuthenticated ? user.name : ""}
               required
               autoComplete="off"
             />
@@ -71,7 +71,7 @@ const Contact = () => {
               type="email"
               name="Email"
               placeholder="Email"
-              value={isAuthenticated ? user.email : ""}
+              defaultValue={isAuthenticated ? user.email : ""}
               autoComplete="off"
               required
             />
